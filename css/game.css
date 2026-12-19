@@ -94,3 +94,8 @@
 .rps-btn.locked { border-color: #3bff8a; box-shadow: 0 0 20px #3bff8a; }
 #mp-msg.wager { color: #ffc22b; }
 #mp-msg.glitch { color: #ff2bd6; }
+
+/* 2026-12-20 TAGLINE-CLAMP-001: kit renders .menu-brand .tagline as -webkit-box with
+   -webkit-line-clamp:3; long <br>-separated chunks become over-wide centred flex items
+   clipped mid-word. Revert to normal block flow (harmless for short copy). */
+.menu-brand .tagline { display: block; -webkit-line-clamp: unset; overflow: visible; }
