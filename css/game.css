@@ -99,3 +99,11 @@
    -webkit-line-clamp:3; long <br>-separated chunks become over-wide centred flex items
    clipped mid-word. Revert to normal block flow (harmless for short copy). */
 .menu-brand .tagline { display: block; -webkit-line-clamp: unset; overflow: visible; }
+
+/* 2026-12-20 MENU-CENTRE-001: this menu has no 3D showcase behind it — a dead band sat
+   between the brand block and the mode cards. Centre the copy group as one unit. */
+#screen-start .menu-mid { justify-content: center; }
+
+/* 2026-12-20 MENU-CENTRE-002: kit .menu-cta uses margin:auto 0 0 (sinks to bottom band).
+   With MENU-CENTRE-001 centring the column that auto-margin re-opens the dead band — zero it. */
+#screen-start .menu-cta { margin: 0; }
